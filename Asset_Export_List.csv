@@ -1,0 +1,8 @@
+﻿Asset,Recommended format,Suggested filename,Status
+Logo / wordmark,SVG preferred; PNG @2x,fitlife-logo.svg,Export from original design source; not included in this ZIP
+Six final screen references,PNG @2x,01-welcome.png through 06-completed.png,Export from original design source; not included in this ZIP
+Icons,SVG,icon-[name].svg,Export from original design source; not included in this ZIP
+Illustrations,SVG or PNG @2x,illustration-[name].svg,Export from original design source; not included in this ZIP
+Interaction demonstration,MP4 or GIF,fitlife-onboarding-flow.mp4,Export from original design source; not included in this ZIP
+Typography reference,Licensed font files or font-family/source note,fonts/ or typography.txt,Export from original design source; not included in this ZIP
+Editable design source,Original design file or authorized link,design-source-link.txt,Export from original design source; not included in this ZIP

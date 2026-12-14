@@ -1,0 +1,25 @@
+FITLIFE — MOCK DEVELOPER HANDOFF MEETING SCRIPT
+
+Opening:
+"Hello. Today I will hand off the FitLife fitness onboarding project. It has six steps: Welcome, Fitness Goal, Fitness Level, Workout Schedule, Personal Details, and Completed."
+
+Walkthrough:
+1. Explain the purpose of each of the six screens.
+2. Demonstrate goal, level, and duration selection.
+3. Explain Back and Continue navigation and progress updates.
+4. Explain Personal Details validation.
+5. Show the completion summary and Start Again reset.
+
+Asset handoff:
+"I have prepared an asset export list for the logo, screen references, icons, illustrations, interaction recording, typography reference, and editable design source. The actual assets should be exported from the original design source in the agreed formats."
+
+Questions:
+Use the Q&A section in FitLife_Developer_Handoff_Specification.docx. For unknown items such as exact validation ranges and breakpoints, state that they need confirmation rather than guessing.
+
+Feedback:
+Ask which behaviours are unclear, whether any assets are missing, whether responsive and validation rules are clear, and what implementation risks exist. Record actual feedback in Developer_Feedback_Log.csv.
+
+Closing:
+"Thank you. I will update the documentation based on the feedback, assign owners to open issues, and share the revised handoff."
+
+This is a practice script. It does not claim that a real video call or developer meeting has taken place.
